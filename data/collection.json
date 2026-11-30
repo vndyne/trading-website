@@ -1,5 +1,5 @@
 {
-  "total": 2654,
+  "total": 2664,
   "items": [
     {
       "id": 5,
@@ -783,8 +783,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 448,
-      "wanters": 111,
+      "owners": 449,
+      "wanters": 110,
       "notes": "Amazing video from the orchestra from a great angle. Shaky when zooming in and out in the first 30 minutes, and a few heads in frame at times, but the filming is unmatched. This was supposed to be Jackie Burns’ last night, but she’d been sick since late January and ended up missing this performance. Donna is just INCREDIBLE as Elphaba… Master has released a new 2023 remaster that is available through him.",
       "cast": [
         {
@@ -10871,7 +10871,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 196,
+      "owners": 197,
       "wanters": 46,
       "notes": "Excellent HD capture of Jackie's return to the role, captured from the orchestra. Jackie remains one of the most powerful and brilliant Elphaba's of all time. Stunning riffs, growls and variations, a perfect performance! A+",
       "cast": [
@@ -21559,7 +21559,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 352,
-      "wanters": 61,
+      "wanters": 62,
       "notes": "Commonly circulates as a re-authored disc. Original disc should have the menu shown in the screenshots below, as well as the size VOB + Smalls (4.13 GB).",
       "cast": [
         {
@@ -26118,7 +26118,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 281,
-      "wanters": 67,
+      "wanters": 68,
       "notes": "Heads at the bottom of the screen during a good part of the show when action takes place at the foot of the stage, but it's shot around well. A-",
       "cast": [
         {
@@ -28432,7 +28432,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 355,
+      "owners": 356,
       "wanters": 94,
       "notes": "Well filmed from the balcony on the first night of previews. Occasional heads appear in the bottom of the shot. A bit shaky at times, but overall pretty good, with great close ups.\nMultiple copies are circulating; the 4.38 GB file is the same as the 4.18 GB file, except with the menu file duplicated (in both VIDEO_TS.VOB and VTS_01_0.VOB).",
       "cast": [
@@ -30602,7 +30602,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 599,
-      "wanters": 156,
+      "wanters": 157,
       "notes": "Nice HD capture of this immersive production that takes place all over the theater. Everything is captured as well as can be done in this setting. A beautiful production with so many layers and phenomenal performances. A-\n\nContains the song Natasha Lost before it was cut.",
       "cast": [
         {
@@ -43661,7 +43661,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 291,
-      "wanters": 64,
+      "wanters": 65,
       "notes": "Excellent HD capture of the new whimsical musical. The entire cast gives great performances in this fun and sweet tale of a dreamer! A-",
       "cast": [
         {
@@ -44669,7 +44669,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 327,
-      "wanters": 40,
+      "wanters": 41,
       "notes": "This show is magical, Phillipa is captivating, and the entire ensemble is perfectly quirky. There have been a few changes since Berkeley that tighten up the show a bit and make it ready for Broadway. A near perfect capture with no washout, no obstruction, and just one very quick dropout. It's filmed in 16:9, with a mix of wides, mediums, and close-ups. The sound is excellent. Includes curtain call and playbill scans.",
       "cast": [
         {
@@ -55010,7 +55010,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 247,
-      "wanters": 49,
+      "wanters": 50,
       "notes": "Excellent capture with many great close ups. Shot at a 2 pm show by Major. A\n\nMultiple copies circulate:\n\nVOB + Smalls (4.26 GB) - 2 discs and has a lot of generational loss.\nVOB + Smalls (2.21 GB) - Better copy however the color is off and the picture has some bending across the screen in wide shots.\nVOB + Smalls (2.49 GB) - 2nd Generation copy, rare in this condition and was received from SunsetBlvd79’s collection. Much better copy with great colors though it still isn’t as clear as the master copy which isn’t circulating. \n\nScreenshots below are from the 2nd Generation copy\n",
       "cast": [
         {
@@ -61819,7 +61819,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 305,
+      "owners": 306,
       "wanters": 55,
       "notes": "Recorded before the show had ever been staged. Some minor plot differences and some different lyrics, and includes some songs that never made it to the show we know and love today (example: As If By Magic, part of a plot line that followed closer to the original novel.) No orchestra - the instrumental is just a piano backing everything. Stage directions spoken (example going into ALAYM: Scene four, a cheap rented room).\nRecently replaced with a new, clearer, copy—this one including somewhere around 30 tracks, compared to 12.",
       "cast": [
@@ -77010,6 +77010,434 @@
       ],
       "updatedAt": "2026-08-25T09:48:57.000000Z",
       "collectedAt": "2026-08-25T09:48:45.000000Z"
+    },
+    {
+      "id": 5795,
+      "show": "Monty Python's Spamalot",
+      "tour": "Hollywood Bowl",
+      "date": {
+        "full_date": "2015-07-31",
+        "month_known": true,
+        "day_known": true,
+        "date_variant": null,
+        "time": "evening"
+      },
+      "time": "evening",
+      "master": "SJ Bernly",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "VOB & smalls - 7.11 GB",
+      "venue": "Hollywood Bowl",
+      "city": "Los Angeles",
+      "giftingStatus": "Never Gift",
+      "limitedStatus": "Unrestricted",
+      "owners": 75,
+      "wanters": 37,
+      "notes": "Previous notes stated that Act 2 ends before the Killer Bunny, just after Tim the Enchanter's entrance. This is in fact a full capture, but VTS_01_4.VOB is missing from the Act 2 folder in most circulating copies. Check with traders, as a full copy does exist.",
+      "cast": [
+        {
+          "performer": {
+            "id": 11351,
+            "name": "Craig Robinson",
+            "slug": "craig-robinson",
+            "url": "encora.it/performers/craig-robinson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 5707,
+            "name": "King Arthur",
+            "slug": "king-arthur",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/king-arthur",
+            "order": 1
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1079,
+            "name": "Merle Dandridge",
+            "slug": "merle-dandridge",
+            "url": "encora.it/performers/merle-dandridge",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 5709,
+            "name": "Lady of The Lake",
+            "slug": "lady-of-lake",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/lady-of-lake",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2009,
+            "name": "Jesse Tyler Ferguson",
+            "slug": "jesse-tyler-ferguson",
+            "url": "encora.it/performers/jesse-tyler-ferguson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 734,
+            "name": "Sir Robin",
+            "slug": "sir-robin",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/sir-robin",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3717,
+            "name": "Rick Holmes",
+            "slug": "rick-holmes",
+            "url": "encora.it/performers/rick-holmes",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 736,
+            "name": "Sir Lancelot",
+            "slug": "sir-lancelot",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/sir-lancelot",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1599,
+            "name": "Kevin Chamberlin",
+            "slug": "kevin-chamberlin",
+            "url": "encora.it/performers/kevin-chamberlin",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 747,
+            "name": "Sir Bedevere",
+            "slug": "sir-bedevere",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/sir-bedevere",
+            "order": 5
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11354,
+            "name": "Eric Idle",
+            "slug": "eric-idle",
+            "url": "encora.it/performers/eric-idle",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6715,
+            "name": "Historian",
+            "slug": "historian",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/historian",
+            "order": 6
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11352,
+            "name": "Warwick Davis",
+            "slug": "warwick-davis",
+            "url": "encora.it/performers/warwick-davis",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 750,
+            "name": "Patsy",
+            "slug": "patsy",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/patsy",
+            "order": 9
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11353,
+            "name": "Tom Deckman",
+            "slug": "tom-deckman",
+            "url": "encora.it/performers/tom-deckman",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 5710,
+            "name": "Prince Herbert",
+            "slug": "prince-herbert",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/prince-herbert",
+            "order": 10
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 9855,
+            "name": "Christian Slater",
+            "slug": "christian-slater",
+            "url": "encora.it/performers/christian-slater",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 5708,
+            "name": "Sir Galahad",
+            "slug": "sir-galahad",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/sir-galahad",
+            "order": 11
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 26305,
+            "name": "Holly Cruikshank",
+            "slug": "holly-cruikshank",
+            "url": "encora.it/performers/holly-cruikshank",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11364,
+            "name": "Estevan Valdes",
+            "slug": "estevan-valdes",
+            "url": "encora.it/performers/estevan-valdes",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11363,
+            "name": "Marco Ramos",
+            "slug": "marco-ramos",
+            "url": "encora.it/performers/marco-ramos",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11362,
+            "name": "Katheryne Penny",
+            "slug": "katheryne-penny",
+            "url": "encora.it/performers/katheryne-penny",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11361,
+            "name": "Adrianna Rose Lyons",
+            "slug": "adrianna-rose-lyons",
+            "url": "encora.it/performers/adrianna-rose-lyons",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 9774,
+            "name": "Gavin Lodge",
+            "slug": "gavin-lodge",
+            "url": "encora.it/performers/gavin-lodge",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11360,
+            "name": "Amanda Kloots",
+            "slug": "amanda-kloots",
+            "url": "encora.it/performers/amanda-kloots",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11359,
+            "name": "Jamie Karen",
+            "slug": "jamie-karen",
+            "url": "encora.it/performers/jamie-karen",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11033,
+            "name": "Marisa Field",
+            "slug": "marisa-field",
+            "url": "encora.it/performers/marisa-field",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11357,
+            "name": "Jeremy Duvall",
+            "slug": "jeremy-duvall",
+            "url": "encora.it/performers/jeremy-duvall",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11356,
+            "name": "Venny Carranza",
+            "slug": "venny-carranza",
+            "url": "encora.it/performers/venny-carranza",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11355,
+            "name": "Matt Steven Bauer",
+            "slug": "matt-steven-bauer",
+            "url": "encora.it/performers/matt-steven-bauer",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6716,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/monty-pythons-spamalot/characters/ensemble",
+            "order": 47
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T15:47:17.000000Z",
+      "collectedAt": "2026-11-30T15:47:03.000000Z"
     },
     {
       "id": 5801,
@@ -113071,6 +113499,282 @@
       "collectedAt": "2026-08-10T15:28:16.000000Z"
     },
     {
+      "id": 10275,
+      "show": "The Front Page",
+      "tour": "Fifth Broadway Revival",
+      "date": {
+        "full_date": "2016-10-27",
+        "month_known": true,
+        "day_known": true,
+        "date_variant": null,
+        "time": "evening"
+      },
+      "time": "evening",
+      "master": "SunsetBlvd79",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "VOB + smalls - 7.89 GB",
+      "venue": "Broadhurst Theatre",
+      "city": "New York",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 77,
+      "wanters": 33,
+      "notes": "Well shot but from a strong angle and restricted view. Sound is nice.",
+      "cast": [
+        {
+          "performer": {
+            "id": 2005,
+            "name": "Nathan Lane",
+            "slug": "nathan-lane",
+            "url": "encora.it/performers/nathan-lane",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9316,
+            "name": "Walter Burns",
+            "slug": "walter-burns",
+            "url": "encora.it/shows/the-front-page/characters/walter-burns",
+            "order": 1
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 15574,
+            "name": "John Slattery",
+            "slug": "john-slattery",
+            "url": "encora.it/performers/john-slattery",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9317,
+            "name": "Hildy Johnson",
+            "slug": "hildy-johnson",
+            "url": "encora.it/shows/the-front-page/characters/hildy-johnson",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10692,
+            "name": "John Goodman",
+            "slug": "john-goodman",
+            "url": "encora.it/performers/john-goodman",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9318,
+            "name": "Sheriff Hartman",
+            "slug": "sheriff-hartman",
+            "url": "encora.it/shows/the-front-page/characters/sheriff-hartman",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3460,
+            "name": "Jefferson Mays",
+            "slug": "jefferson-mays",
+            "url": "encora.it/performers/jefferson-mays",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9319,
+            "name": "Bensinger",
+            "slug": "bensinger",
+            "url": "encora.it/shows/the-front-page/characters/bensinger",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10449,
+            "name": "Holland Taylor",
+            "slug": "holland-taylor",
+            "url": "encora.it/performers/holland-taylor",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9320,
+            "name": "Mrs. Grant",
+            "slug": "mrs-grant",
+            "url": "encora.it/shows/the-front-page/characters/mrs-grant",
+            "order": 5
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2096,
+            "name": "Sherie Rene Scott",
+            "slug": "sherie-rene-scott",
+            "url": "encora.it/performers/sherie-rene-scott",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9321,
+            "name": "Mollie Malloy",
+            "slug": "mollie-malloy",
+            "url": "encora.it/shows/the-front-page/characters/mollie-malloy",
+            "order": 6
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10109,
+            "name": "Robert Morse",
+            "slug": "robert-morse",
+            "url": "encora.it/performers/robert-morse",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 9322,
+            "name": "Mr. Pincus",
+            "slug": "mr-pincus",
+            "url": "encora.it/shows/the-front-page/characters/mr-pincus",
+            "order": 7
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 132452,
+            "name": "Dann Florek",
+            "slug": "dann-florek",
+            "url": "encora.it/performers/dann-florek",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 103765,
+            "name": "The Mayor",
+            "slug": "mayor",
+            "url": "encora.it/shows/the-front-page/characters/mayor",
+            "order": 8
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 99197,
+            "name": "Halley Feiffer",
+            "slug": "halley-feiffer",
+            "url": "encora.it/performers/halley-feiffer",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 103766,
+            "name": "Peggy Grant",
+            "slug": "peggy-grant",
+            "url": "encora.it/shows/the-front-page/characters/peggy-grant",
+            "order": 9
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3984,
+            "name": "Richard Gallagher",
+            "slug": "richard-gallagher",
+            "url": "encora.it/performers/richard-gallagher",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 103767,
+            "name": "A Boy Scout",
+            "slug": "boy-scout",
+            "url": "encora.it/shows/the-front-page/characters/boy-scout",
+            "order": 10
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1406,
+            "name": "Michael X. Martin",
+            "slug": "michael-x-martin",
+            "url": "encora.it/performers/michael-x-martin",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 103768,
+            "name": "Tony",
+            "slug": "tony",
+            "url": "encora.it/shows/the-front-page/characters/tony",
+            "order": 11
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2014,
+            "name": "Danny Mastrogiorgio",
+            "slug": "danny-mastrogiorgio",
+            "url": "encora.it/performers/danny-mastrogiorgio",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 103769,
+            "name": "Diamond Louie",
+            "slug": "diamond-louie",
+            "url": "encora.it/shows/the-front-page/characters/diamond-louie",
+            "order": 12
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 11414,
+            "name": "Micah Stock",
+            "slug": "micah-stock",
+            "url": "encora.it/performers/micah-stock",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 103770,
+            "name": "Woodenshoes Eichorn",
+            "slug": "woodenshoes-eichorn",
+            "url": "encora.it/shows/the-front-page/characters/woodenshoes-eichorn",
+            "order": 13
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T15:48:19.000000Z",
+      "collectedAt": "2026-11-30T15:47:58.000000Z"
+    },
+    {
       "id": 10280,
       "show": "Funny Girl",
       "tour": "Actors' Fund Benefit Concert",
@@ -121949,8 +122653,8 @@
       "city": "Los Angeles",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 66,
-      "wanters": 31,
+      "owners": 67,
+      "wanters": 30,
       "notes": "Emily does a fantastic job as Glinda. Eden gives a sensational performance with nifty riffs. Solid performances and show. A beautiful capture of this performance. A",
       "cast": [
         {
@@ -125349,8 +126053,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 96,
-      "wanters": 69,
+      "owners": 97,
+      "wanters": 68,
       "notes": null,
       "cast": [
         {
@@ -135932,7 +136636,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 380,
-      "wanters": 67,
+      "wanters": 68,
       "notes": "Housecam with soundboard audio. Original file is 5.33 GB MP4. Check with traders for files! Multiple files exist",
       "cast": [
         {
@@ -158226,8 +158930,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 58,
-      "wanters": 21,
+      "owners": 59,
+      "wanters": 20,
       "notes": "Little to no obstructions, with nice close-ups and sound. Missing ten seconds near the end.",
       "cast": [
         {
@@ -182862,7 +183566,7 @@
       "city": "Wichita",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 26,
+      "owners": 27,
       "wanters": 12,
       "notes": "Semi pro-shot, using one camera. Includes scanned program information.",
       "cast": [
@@ -182968,7 +183672,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 86,
-      "wanters": 50,
+      "wanters": 51,
       "notes": "Camera on a tripod in rear orchestra. Soundboard.",
       "cast": [
         {
@@ -210623,7 +211327,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 53,
+      "owners": 54,
       "wanters": 37,
       "notes": "Spotlight washout is pretty terrible. Lots of heads, not really in the way but annoying since it's mostly shot full-stage. Taper zooms once in a while, but the actors are still white blobs. Multiple versions circulate.",
       "cast": [
@@ -212413,7 +213117,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 78,
-      "wanters": 56,
+      "wanters": 57,
       "notes": "Super fun seeing this show with Robin de Jesús as Usnavi! Plus a number of understudies for this performance. Steady, clear 1080p HD 16:9 widescreen capture with minimal obstruction, only a couple of heads on the farthest downstage and sides of the stage. Mix of wides, medium, and close zooms to capture individual performances and ensemble numbers (the choreography was fun!). First minute or so of each act is audio only due to ushers, very few dropouts otherwise. Audio of a fundraising speech at the end of the show. Audio fed in from external source so it's super clear.",
       "cast": [
         {
@@ -219510,8 +220214,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 53,
-      "wanters": 52,
+      "owners": 54,
+      "wanters": 51,
       "notes": "The commonly circulating copy, which is 2.46 GB, is missing VOBs with the interviews and behind-the-scenes features. Also, the show itself seems to be in the wrong aspect ratio. The screenshots are from this copy.",
       "cast": [
         {
@@ -222413,7 +223117,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 99,
-      "wanters": 58,
+      "wanters": 59,
       "notes": "Virtual celebration of RENT and its impact on the collective cultural consciousness. Featured a selection of iconic songs by some of todays most beloved recording and theatre artists, exclusive content uncovering how RENT came to life, and reflections on the driving force of Jonathans legacy in the American theatre.",
       "cast": [
         {
@@ -224847,7 +225551,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 74,
-      "wanters": 29,
+      "wanters": 30,
       "notes": "The 1994 Demo that Jonathan Larson used to secure the New York Musicals Festival workshop production. 45 tracks.\r\nSome copies circulate with 36 tracks, (ending with Seasons of Love B), or 44 tracks, (missing Real Estate (Coming Soon)). ",
       "cast": [
         {
@@ -250564,7 +251268,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 24,
-      "wanters": 11,
+      "wanters": 12,
       "notes": "Broadcast on PBS. From her starring roles in Broadway's Wicked and Waitress, to her chart-topping Billboard recordings, Shoshana Bean has captivated audiences around the world. In this concert special, she unleashes her passion and powerhouse vocals, igniting a dazzlingly diverse selection of songs.",
       "cast": [
         {
@@ -255590,6 +256294,605 @@
       ],
       "updatedAt": "2026-11-24T12:00:42.000000Z",
       "collectedAt": "2026-11-24T11:59:26.000000Z"
+    },
+    {
+      "id": 1120607,
+      "show": "Broadway Backwards (Concerts)",
+      "tour": "Broadway Backwards 9",
+      "date": {
+        "full_date": "2014-03-24",
+        "month_known": true,
+        "day_known": true,
+        "date_variant": null,
+        "time": "evening"
+      },
+      "time": "evening",
+      "master": "pro-shot",
+      "mediaType": "video",
+      "recordingType": "pro-shot",
+      "amountRecorded": "complete",
+      "format": "VOB + smalls - 3.93 GB",
+      "venue": "Al Hirschfeld Theatre",
+      "city": "New York",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 76,
+      "wanters": 51,
+      "notes": "Multicam proshot. The best of Broadway wowed a sold-out house at the Al Hirschfeld Theatre, bringing laughter, tears and cheers to the unforgettable ninth annual edition of Broadway Backwards.",
+      "cast": [
+        {
+          "performer": {
+            "id": 1013,
+            "name": "Max von Essen",
+            "slug": "max-von-essen",
+            "url": "encora.it/performers/max-von-essen",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1863,
+            "name": "Ken Page",
+            "slug": "ken-page",
+            "url": "encora.it/performers/ken-page",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1881,
+            "name": "Billy Porter",
+            "slug": "billy-porter",
+            "url": "encora.it/performers/billy-porter",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1704,
+            "name": "Tony Yazbeck",
+            "slug": "tony-yazbeck",
+            "url": "encora.it/performers/tony-yazbeck",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1912,
+            "name": "Michael Berresse",
+            "slug": "michael-berresse",
+            "url": "encora.it/performers/michael-berresse",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1817,
+            "name": "Beth Leavel",
+            "slug": "beth-leavel",
+            "url": "encora.it/performers/beth-leavel",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2483,
+            "name": "Roger Rees",
+            "slug": "roger-rees",
+            "url": "encora.it/performers/roger-rees",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 340,
+            "name": "Jonathan Groff",
+            "slug": "jonathan-groff",
+            "url": "encora.it/performers/jonathan-groff",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 23,
+            "name": "Robin de Jesús",
+            "slug": "robin-de-jesus",
+            "url": "encora.it/performers/robin-de-jesus",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3,
+            "name": "Kyle Dean Massey",
+            "slug": "kyle-dean-massey",
+            "url": "encora.it/performers/kyle-dean-massey",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3693,
+            "name": "Jose Llana",
+            "slug": "jose-llana",
+            "url": "encora.it/performers/jose-llana",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1454,
+            "name": "Cass Morgan",
+            "slug": "cass-morgan",
+            "url": "encora.it/performers/cass-morgan",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3391,
+            "name": "Debra Monk",
+            "slug": "debra-monk",
+            "url": "encora.it/performers/debra-monk",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 666,
+            "name": "Norm Lewis",
+            "slug": "norm-lewis",
+            "url": "encora.it/performers/norm-lewis",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 6128,
+            "name": "Patricia Morison",
+            "slug": "patricia-morison",
+            "url": "encora.it/performers/patricia-morison",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4665,
+            "name": "Bryan Batt",
+            "slug": "bryan-batt",
+            "url": "encora.it/performers/bryan-batt",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 7405,
+            "name": "Colin Hanlon",
+            "slug": "colin-hanlon",
+            "url": "encora.it/performers/colin-hanlon",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 18983,
+            "name": "Stephen Bienskie",
+            "slug": "stephen-bienskie",
+            "url": "encora.it/performers/stephen-bienskie",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 253,
+            "name": "Andrew Rannells",
+            "slug": "andrew-rannells",
+            "url": "encora.it/performers/andrew-rannells",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 254,
+            "name": "Brandon Uranowitz",
+            "slug": "brandon-uranowitz",
+            "url": "encora.it/performers/brandon-uranowitz",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 38973,
+            "name": "Sean McGee",
+            "slug": "sean-mcgee",
+            "url": "encora.it/performers/sean-mcgee",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4056,
+            "name": "Anthony Festa",
+            "slug": "anthony-festa",
+            "url": "encora.it/performers/anthony-festa",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1568,
+            "name": "John Tartaglia",
+            "slug": "john-tartaglia",
+            "url": "encora.it/performers/john-tartaglia",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 69,
+            "name": "Stephanie J. Block",
+            "slug": "stephanie-j-block",
+            "url": "encora.it/performers/stephanie-j-block",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4514,
+            "name": "Andy Kelso",
+            "slug": "andy-kelso",
+            "url": "encora.it/performers/andy-kelso",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 290,
+            "name": "Andrew Keenan-Bolger",
+            "slug": "andrew-keenan-bolger",
+            "url": "encora.it/performers/andrew-keenan-bolger",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 390,
+            "name": "Rachel Bay Jones",
+            "slug": "rachel-bay-jones",
+            "url": "encora.it/performers/rachel-bay-jones",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1645,
+            "name": "Uzo Aduba",
+            "slug": "uzo-aduba",
+            "url": "encora.it/performers/uzo-aduba",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 5577,
+            "name": "Marty Lawson",
+            "slug": "marty-lawson",
+            "url": "encora.it/performers/marty-lawson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 63042,
+            "name": "Nicholas Park",
+            "slug": "nicholas-park",
+            "url": "encora.it/performers/nicholas-park",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 77947,
+            "name": "Performer",
+            "slug": "performer",
+            "url": "encora.it/shows/broadway-backwards-concerts/characters/performer",
+            "order": 2
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T15:50:18.000000Z",
+      "collectedAt": "2026-11-30T15:49:51.000000Z"
     },
     {
       "id": 1120669,
@@ -266494,8 +267797,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 190,
-      "wanters": 74,
+      "owners": 191,
+      "wanters": 73,
       "notes": "Nikkis Bobbie debut",
       "cast": [
         {
@@ -283645,7 +284948,7 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 671,
+      "owners": 672,
       "wanters": 155,
       "notes": "This is the only publicly released video recording of this acclaimed, sold out production with the original West End revival cast. This was my first time recording and as a result, mistakes were made. Foolishly, I set the exposure to automatic, so the recording suffered from spotlight washout (I haven't made this mistake since). The washout has mostly been fixed in editing but it's impossible to fully correct. The recording has more zooms than I would like, to prevent further washout. Fortunately, this production is minimalistic and performance-focused so it doesn't hinder the overall experience of the show. The recording is mainly filmed in close-ups and mediums. A head is sometimes visible in the wide shots of the musical numbers. Recording includes the curtain call and marquee.",
       "cast": [
@@ -283998,7 +285301,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 91,
-      "wanters": 113,
+      "wanters": 114,
       "notes": "Excellent 4K capture of this show's final performance. There are occasional moments of wandering and unfocusing. Includes curtain call and the closing speech, audio is fed from external source.",
       "cast": [
         {
@@ -286140,7 +287443,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 641,
-      "wanters": 108,
+      "wanters": 109,
       "notes": "Jeremy's last show!",
       "cast": [
         {
@@ -287100,7 +288403,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 33,
+      "owners": 34,
       "wanters": 16,
       "notes": null,
       "cast": [
@@ -293340,7 +294643,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 267,
+      "owners": 268,
       "wanters": 52,
       "notes": "Nice mix of wide shots and zooms. Some washout is seen. Some shakiness and wandering throughout, although not enough to take away from the video. Overall my best recording to date with Andrew as Beetlejuice and Nat as Delia. Edited by the AMAZING bikinibottomday.",
       "cast": [
@@ -296244,8 +297547,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 260,
-      "wanters": 78,
+      "owners": 261,
+      "wanters": 77,
       "notes": "Excellent 4K capture of Natalie as Delia. There’s a very small obstruction in Act One that only blocks a little bit of action on the very front and right of the stage. Although there are a lot of tight closeups in order to avoid washout, the action is followed very well. There is occasional wandering, unfocusing, and one very brief partial blackout near the end of Act One. Includes curtain call, audio is fed from external source.",
       "cast": [
         {
@@ -305400,7 +306703,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 387,
-      "wanters": 79,
+      "wanters": 80,
       "notes": "Great 4K capture of Joaquina as the Witch! There is minor head obstruction, particularly on the left side which blocks a little action, but is almost entirely worked around. Some moments of wandering and unfocusing. Includes curtain call, audio fed from external source.",
       "cast": [
         {
@@ -306642,7 +307945,7 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 261,
+      "owners": 262,
       "wanters": 67,
       "notes": "Great capture of Vanessa as Satine! Shot around heads but all the action is captured well.",
       "cast": [
@@ -307318,7 +308621,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 38,
-      "wanters": 35,
+      "wanters": 36,
       "notes": null,
       "cast": [
         {
@@ -320211,6 +321514,54 @@
       ],
       "updatedAt": "2026-03-06T13:49:08.000000Z",
       "collectedAt": "2026-03-06T13:48:55.000000Z"
+    },
+    {
+      "id": 1143620,
+      "show": "Prima Facie",
+      "tour": "Broadway",
+      "date": {
+        "full_date": "2023-04-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": null,
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "StarCuffedJeans",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "MP4 (HD) - 4.77 GB",
+      "venue": "John Golden Theatre",
+      "city": "New York",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 63,
+      "wanters": 28,
+      "notes": "starcuffedaward for jodie comer no seriously give her all of the awards",
+      "cast": [
+        {
+          "performer": {
+            "id": 68137,
+            "name": "Jodie Comer",
+            "slug": "jodie-comer",
+            "url": "encora.it/performers/jodie-comer",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 47994,
+            "name": "Tessa",
+            "slug": "tessa",
+            "url": "encora.it/shows/prima-facie/characters/tessa",
+            "order": 1
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T15:47:43.000000Z",
+      "collectedAt": "2026-11-30T15:47:30.000000Z"
     },
     {
       "id": 1143623,
@@ -349163,8 +350514,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 34,
-      "wanters": 33,
+      "owners": 35,
+      "wanters": 32,
       "notes": "Okay 4K capture of this intriguing production. This show has been continuously updated to match the year that it is being performed, so this production mentions specific events that happened in 2020. There is a major head obstruction on the right side which blocks off some action, though it is worked around as best as possible. Some wandering and unfocusing. Includes curtain call, audio is fed from external source.",
       "cast": [
         {
@@ -349269,7 +350620,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 151,
-      "wanters": 47,
+      "wanters": 48,
       "notes": "Great 4K capture of the West End cast! There is some bar and head obstruction that mostly blocks off action on the far sides or when someone is sitting down, including one verse of I’m Not That Girl. There is some flickering throughout the video that isn’t too distracting but might take away from some scenes. Some wandering/readjustment and unfocusing throughout. Washout on wider shots. Includes curtain call, audio fed from external source.",
       "cast": [
         {
@@ -353265,7 +354616,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 639,
-      "wanters": 128,
+      "wanters": 129,
       "notes": "Excellent 4K capture of Jordan in his first week! Three short blackouts in Act One, after All I've Ever Known (30 seconds), in the middle of Hey Little Songbird (25 seconds), and the intro to Wait For Me (15 seconds). Occasional wandering/readjusting and unfocusing. Includes curtain call, We Raise Our Cups, and the post-show BC/EFA speech, audio fed from external source.",
       "cast": [
         {
@@ -359178,7 +360529,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 148,
-      "wanters": 47,
+      "wanters": 48,
       "notes": null,
       "cast": [
         {
@@ -364093,7 +365444,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 190,
-      "wanters": 102,
+      "wanters": 103,
       "notes": null,
       "cast": [
         {
@@ -367733,6 +369084,578 @@
       ],
       "updatedAt": "2026-02-02T08:24:00.000000Z",
       "collectedAt": "2026-01-27T17:21:26.000000Z"
+    },
+    {
+      "id": 1155338,
+      "show": "Hamilton",
+      "tour": "Broadway",
+      "date": {
+        "full_date": "2022-08-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": null,
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "StarCuffedJeans",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "MP4 (HD)",
+      "venue": "Richard Rodgers Theatre",
+      "city": "New York",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 76,
+      "wanters": 32,
+      "notes": "jennifer geller supremacy",
+      "cast": [
+        {
+          "performer": {
+            "id": 714,
+            "name": "Miguel Cervantes",
+            "slug": "miguel-cervantes",
+            "url": "encora.it/performers/miguel-cervantes",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 119,
+            "name": "Alexander Hamilton",
+            "slug": "alexander-hamilton",
+            "url": "encora.it/shows/hamilton/characters/alexander-hamilton",
+            "order": 1
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 16415,
+            "name": "Ta-Tynisa Wilson",
+            "slug": "ta-tynisa-wilson",
+            "url": "encora.it/performers/ta-tynisa-wilson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 120,
+            "name": "Eliza Hamilton",
+            "slug": "eliza-hamilton",
+            "url": "encora.it/shows/hamilton/characters/eliza-hamilton",
+            "order": 2
+          },
+          "status": {
+            "label": "Understudy",
+            "abbreviation": "u/s"
+          }
+        },
+        {
+          "performer": {
+            "id": 5214,
+            "name": "Gregory Treco",
+            "slug": "gregory-treco",
+            "url": "encora.it/performers/gregory-treco",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 121,
+            "name": "Aaron Burr",
+            "slug": "aaron-burr",
+            "url": "encora.it/shows/hamilton/characters/aaron-burr",
+            "order": 3
+          },
+          "status": {
+            "label": "Standby",
+            "abbreviation": "s/b"
+          }
+        },
+        {
+          "performer": {
+            "id": 1012,
+            "name": "Mandy Gonzalez",
+            "slug": "mandy-gonzalez",
+            "url": "encora.it/performers/mandy-gonzalez",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 122,
+            "name": "Angelica Schuyler",
+            "slug": "angelica-schuyler",
+            "url": "encora.it/shows/hamilton/characters/angelica-schuyler",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 5733,
+            "name": "Tamar Greene",
+            "slug": "tamar-greene",
+            "url": "encora.it/performers/tamar-greene",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 123,
+            "name": "George Washington",
+            "slug": "george-washington",
+            "url": "encora.it/shows/hamilton/characters/george-washington",
+            "order": 5
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1521,
+            "name": "Kyle Scatliffe",
+            "slug": "kyle-scatliffe",
+            "url": "encora.it/performers/kyle-scatliffe",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 124,
+            "name": "Marquis de Lafayette",
+            "slug": "marquis-de-lafayette",
+            "url": "encora.it/shows/hamilton/characters/marquis-de-lafayette",
+            "order": 6
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1521,
+            "name": "Kyle Scatliffe",
+            "slug": "kyle-scatliffe",
+            "url": "encora.it/performers/kyle-scatliffe",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 125,
+            "name": "Thomas Jefferson",
+            "slug": "thomas-jefferson",
+            "url": "encora.it/shows/hamilton/characters/thomas-jefferson",
+            "order": 7
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4615,
+            "name": "Fergie L. Philippe",
+            "slug": "fergie-l-philippe",
+            "url": "encora.it/performers/fergie-l-philippe",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 126,
+            "name": "Hercules Mulligan",
+            "slug": "hercules-mulligan",
+            "url": "encora.it/shows/hamilton/characters/hercules-mulligan",
+            "order": 8
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4615,
+            "name": "Fergie L. Philippe",
+            "slug": "fergie-l-philippe",
+            "url": "encora.it/performers/fergie-l-philippe",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 127,
+            "name": "James Madison",
+            "slug": "james-madison",
+            "url": "encora.it/shows/hamilton/characters/james-madison",
+            "order": 9
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 350,
+            "name": "Thayne Jasperson",
+            "slug": "thayne-jasperson",
+            "url": "encora.it/performers/thayne-jasperson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 128,
+            "name": "John Laurens",
+            "slug": "john-laurens",
+            "url": "encora.it/shows/hamilton/characters/john-laurens",
+            "order": 10
+          },
+          "status": {
+            "label": "Understudy",
+            "abbreviation": "u/s"
+          }
+        },
+        {
+          "performer": {
+            "id": 350,
+            "name": "Thayne Jasperson",
+            "slug": "thayne-jasperson",
+            "url": "encora.it/performers/thayne-jasperson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 129,
+            "name": "Philip Hamilton",
+            "slug": "philip-hamilton",
+            "url": "encora.it/shows/hamilton/characters/philip-hamilton",
+            "order": 11
+          },
+          "status": {
+            "label": "Understudy",
+            "abbreviation": "u/s"
+          }
+        },
+        {
+          "performer": {
+            "id": 3189,
+            "name": "Aubin Wise",
+            "slug": "aubin-wise",
+            "url": "encora.it/performers/aubin-wise",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 130,
+            "name": "Peggy Schuyler",
+            "slug": "peggy-schuyler",
+            "url": "encora.it/shows/hamilton/characters/peggy-schuyler",
+            "order": 12
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3189,
+            "name": "Aubin Wise",
+            "slug": "aubin-wise",
+            "url": "encora.it/performers/aubin-wise",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 131,
+            "name": "Maria Reynolds",
+            "slug": "maria-reynolds",
+            "url": "encora.it/shows/hamilton/characters/maria-reynolds",
+            "order": 13
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3200,
+            "name": "Euan Morton",
+            "slug": "euan-morton",
+            "url": "encora.it/performers/euan-morton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 132,
+            "name": "King George III",
+            "slug": "king-george-iii",
+            "url": "encora.it/shows/hamilton/characters/king-george-iii",
+            "order": 14
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10835,
+            "name": "Alexander Ferguson",
+            "slug": "alexander-ferguson",
+            "url": "encora.it/performers/alexander-ferguson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 134,
+            "name": "Philip Schuyler",
+            "slug": "philip-schuyler",
+            "url": "encora.it/shows/hamilton/characters/philip-schuyler",
+            "order": 15
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10835,
+            "name": "Alexander Ferguson",
+            "slug": "alexander-ferguson",
+            "url": "encora.it/performers/alexander-ferguson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 133,
+            "name": "James Reynolds",
+            "slug": "james-reynolds",
+            "url": "encora.it/shows/hamilton/characters/james-reynolds",
+            "order": 16
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10835,
+            "name": "Alexander Ferguson",
+            "slug": "alexander-ferguson",
+            "url": "encora.it/performers/alexander-ferguson",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 135,
+            "name": "Doctor",
+            "slug": "doctor",
+            "url": "encora.it/shows/hamilton/characters/doctor",
+            "order": 17
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3191,
+            "name": "Sean Harrison Jones",
+            "slug": "sean-harrison-jones",
+            "url": "encora.it/performers/sean-harrison-jones",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 136,
+            "name": "Samuel Seabury",
+            "slug": "samuel-seabury",
+            "url": "encora.it/shows/hamilton/characters/samuel-seabury",
+            "order": 18
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 3192,
+            "name": "Willie Smith III",
+            "slug": "willie-smith-iii",
+            "url": "encora.it/performers/willie-smith-iii",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 137,
+            "name": "Charles Lee",
+            "slug": "charles-lee",
+            "url": "encora.it/shows/hamilton/characters/charles-lee",
+            "order": 19
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 353,
+            "name": "Roddy Kennedy",
+            "slug": "roddy-kennedy",
+            "url": "encora.it/performers/roddy-kennedy",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 138,
+            "name": "George Eacker",
+            "slug": "george-eacker",
+            "url": "encora.it/shows/hamilton/characters/george-eacker",
+            "order": 20
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 29922,
+            "name": "Justice Moore",
+            "slug": "justice-moore",
+            "url": "encora.it/performers/justice-moore",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 5216,
+            "name": "Lauren Boyd",
+            "slug": "lauren-boyd",
+            "url": "encora.it/performers/lauren-boyd",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 6455,
+            "name": "Amanda Braun",
+            "slug": "amanda-braun",
+            "url": "encora.it/performers/amanda-braun",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 1474,
+            "name": "Jennifer Geller",
+            "slug": "jennifer-geller",
+            "url": "encora.it/performers/jennifer-geller",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 10841,
+            "name": "Malik Shabazz Kitchen",
+            "slug": "malik-shabazz-kitchen",
+            "url": "encora.it/performers/malik-shabazz-kitchen",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3202,
+            "name": "Eddy Lee",
+            "slug": "eddy-lee",
+            "url": "encora.it/performers/eddy-lee",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 72826,
+            "name": "Gabriella Sorrentino",
+            "slug": "gabriella-sorrentino",
+            "url": "encora.it/performers/gabriella-sorrentino",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 1028,
+            "name": "Ensemble",
+            "slug": "ensemble-5",
+            "url": "encora.it/shows/hamilton/characters/ensemble-5",
+            "order": 21
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        }
+      ],
+      "updatedAt": "2026-11-30T15:49:45.000000Z",
+      "collectedAt": "2026-11-30T15:49:38.000000Z"
     },
     {
       "id": 1155370,
@@ -371396,7 +373319,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 119,
-      "wanters": 42,
+      "wanters": 43,
       "notes": "Crystal performed in Jodeci's track. Previously listed with Topher J. Babb on as a swing, however he is not featured in the video, so it was likely due to the cast board at the theater being incorrect.",
       "cast": [
         {
@@ -386553,7 +388476,7 @@
       "city": "Dayton",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 158,
+      "owners": 159,
       "wanters": 52,
       "notes": "Near perfect video of Cecilia and John as Eurydice and Orpheus, respectively. They are incredibly fantastic and are such a cute pair. Some washout and shakiness throughout.",
       "cast": [
@@ -387054,7 +388977,7 @@
       "city": "Chicago",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 61,
+      "owners": 62,
       "wanters": 12,
       "notes": "first preview! super enthusiastic audience - lots of cheering, laughter, and applause throughout from all of us. this is a pretty clear audio, it clips a couple times when the crowd got loud but overall you should be able to make out everything. there were multiple latecomers in my section who were talking trying to find their seats, but it quiets down further into the act. i took my best guesses at song titles for the tracked version as there isn't a song list in the playbill",
       "cast": [
@@ -389945,7 +391868,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 123,
+      "owners": 124,
       "wanters": 54,
       "notes": "Tony nomination day",
       "cast": [
@@ -393579,7 +395502,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 278,
-      "wanters": 63,
+      "wanters": 64,
       "notes": null,
       "cast": [
         {
@@ -394796,7 +396719,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 56,
-      "wanters": 8,
+      "wanters": 9,
       "notes": "London Musical Theatre Orchestra, musical director Andy Einhorn.\nBroadcast on May 17, 2024, on PBS Great Performances \nReleased a Director’s Cut called Audra McDonald - I Am What I Am on National Theatre at Home on April, 30 2026.",
       "cast": [
         {
@@ -408144,7 +410067,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 503,
+      "owners": 504,
       "wanters": 105,
       "notes": null,
       "cast": [
@@ -408702,7 +410625,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 245,
-      "wanters": 79,
+      "wanters": 80,
       "notes": null,
       "cast": [
         {
@@ -411355,7 +413278,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 144,
+      "owners": 145,
       "wanters": 48,
       "notes": null,
       "cast": [
@@ -417891,7 +419814,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 53,
-      "wanters": 23,
+      "wanters": 24,
       "notes": "One of Kenita R. Miller's unexpected final performances in this revival, literal days before giving birth to her daughter Nova Pearl! I left this show going this deserves to be on Broadway once a year. A stunningly excellent piece of theatre with an across-the-board perfect cast - this set a new bar for the kind of work I expect from Broadway.",
       "cast": [
         {
@@ -421192,8 +423115,8 @@
       "city": "Cambridge",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 397,
-      "wanters": 109,
+      "owners": 398,
+      "wanters": 108,
       "notes": null,
       "cast": [
         {
@@ -422918,7 +424841,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 173,
+      "owners": 174,
       "wanters": 105,
       "notes": null,
       "cast": [
@@ -423464,7 +425387,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 387,
-      "wanters": 97,
+      "wanters": 98,
       "notes": null,
       "cast": [
         {
@@ -428596,7 +430519,7 @@
       "city": null,
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 59,
+      "owners": 60,
       "wanters": 29,
       "notes": null,
       "cast": [
@@ -433252,7 +435175,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 84,
-      "wanters": 70,
+      "wanters": 71,
       "notes": "The watermarked version is the only circulating copy as of now.\n7/28/25 - the non-watermarked version now exists. Ask the trader which version they have.",
       "cast": [
         {
@@ -437795,7 +439718,7 @@
       "city": "Findlay",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 194,
+      "owners": 195,
       "wanters": 62,
       "notes": null,
       "cast": [
@@ -450682,7 +452605,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 128,
+      "owners": 129,
       "wanters": 57,
       "notes": null,
       "cast": [
@@ -467519,8 +469442,8 @@
       "city": "London",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 441,
-      "wanters": 81,
+      "owners": 442,
+      "wanters": 80,
       "notes": null,
       "cast": [
         {
@@ -483325,7 +485248,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 194,
-      "wanters": 75,
+      "wanters": 76,
       "notes": "Only known video of Lilianna Hendy as Dinah.",
       "cast": [
         {
@@ -486830,7 +488753,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 32,
+      "owners": 33,
       "wanters": 10,
       "notes": null,
       "cast": [
@@ -489721,7 +491644,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 217,
-      "wanters": 84,
+      "wanters": 85,
       "notes": null,
       "cast": [
         {
@@ -491522,7 +493445,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 167,
-      "wanters": 70,
+      "wanters": 71,
       "notes": null,
       "cast": [
         {
@@ -497761,8 +499684,8 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 304,
-      "wanters": 92,
+      "owners": 305,
+      "wanters": 91,
       "notes": null,
       "cast": [
         {
@@ -506493,7 +508416,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 528,
-      "wanters": 231,
+      "wanters": 232,
       "notes": null,
       "cast": [
         {
@@ -526399,7 +528322,7 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 53,
+      "owners": 54,
       "wanters": 40,
       "notes": null,
       "cast": [
@@ -537241,7 +539164,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 17,
+      "owners": 18,
       "wanters": 6,
       "notes": null,
       "cast": [
@@ -539790,7 +541713,7 @@
       "city": "New York",
       "giftingStatus": "Gift On Request",
       "limitedStatus": "Unrestricted",
-      "owners": 52,
+      "owners": 53,
       "wanters": 2,
       "notes": null,
       "cast": [
@@ -545858,7 +547781,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 312,
-      "wanters": 111,
+      "wanters": 112,
       "notes": null,
       "cast": [
         {
@@ -550710,8 +552633,8 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 89,
-      "wanters": 84,
+      "owners": 90,
+      "wanters": 83,
       "notes": null,
       "cast": [
         {
@@ -566511,7 +568434,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 230,
-      "wanters": 98,
+      "wanters": 99,
       "notes": null,
       "cast": [
         {
@@ -575591,8 +577514,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 125,
-      "wanters": 93,
+      "owners": 126,
+      "wanters": 92,
       "notes": "This was one of the performances filmed for the New York Public Library for Performing Arts Archive",
       "cast": [
         {
@@ -577296,7 +579219,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 65,
+      "owners": 64,
       "wanters": 38,
       "notes": null,
       "cast": [
@@ -593281,8 +595204,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 772,
-      "wanters": 252,
+      "owners": 771,
+      "wanters": 253,
       "notes": "Only released by the master as a 9.68 GB MP4, other file sizes are rips.",
       "cast": [
         {
@@ -594220,7 +596143,7 @@
       "city": "London",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 283,
+      "owners": 284,
       "wanters": 53,
       "notes": null,
       "cast": [
@@ -597606,8 +599529,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 79,
-      "wanters": 54,
+      "owners": 80,
+      "wanters": 53,
       "notes": null,
       "cast": [
         {
@@ -597679,8 +599602,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 100,
-      "wanters": 64,
+      "owners": 101,
+      "wanters": 63,
       "notes": null,
       "cast": [
         {
@@ -605263,7 +607186,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 7,
-      "wanters": 12,
+      "wanters": 14,
       "notes": "Rent Remixed! D- 43 minutes of highlights, about 38 of which are the back wall/ladder/ceiling.  Act 1 is from Life Support through Another Day, Act 2 from TMOLM through Goodbye Love.  Closing performance.",
       "cast": [
         {
@@ -607584,6 +609507,462 @@
       ],
       "updatedAt": "2026-08-14T04:28:28.000000Z",
       "collectedAt": "2026-08-14T04:28:19.000000Z"
+    },
+    {
+      "id": 2022915,
+      "show": "Huzzah!",
+      "tour": "The Old Globe",
+      "date": {
+        "full_date": "2025-09-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": null,
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "MTTZ",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "4K MP4 (9.04 GB)",
+      "venue": "The Old Globe",
+      "city": "San Diego",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 73,
+      "wanters": 19,
+      "notes": null,
+      "cast": [
+        {
+          "performer": {
+            "id": 10154,
+            "name": "Beth Stafford Laird",
+            "slug": "beth-stafford-laird",
+            "url": "encora.it/performers/beth-stafford-laird",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94836,
+            "name": "Gwen Mirandola",
+            "slug": "gwen-mirandola",
+            "url": "encora.it/shows/huzzah/characters/gwen-mirandola",
+            "order": 1
+          },
+          "status": {
+            "label": "Understudy",
+            "abbreviation": "u/s"
+          }
+        },
+        {
+          "performer": {
+            "id": 22470,
+            "name": "Cailen Fu",
+            "slug": "cailen-fu",
+            "url": "encora.it/performers/cailen-fu",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94835,
+            "name": "Kate Mirandola",
+            "slug": "kate-mirandola",
+            "url": "encora.it/shows/huzzah/characters/kate-mirandola",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4010,
+            "name": "Anthony Chatmon II",
+            "slug": "anthony-chatmon-ii",
+            "url": "encora.it/performers/anthony-chatmon-ii",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94838,
+            "name": "Gareth",
+            "slug": "gareth",
+            "url": "encora.it/shows/huzzah/characters/gareth",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 8825,
+            "name": "Leo Roberts",
+            "slug": "leo-roberts",
+            "url": "encora.it/performers/leo-roberts",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94840,
+            "name": "Sir Roland Prowd",
+            "slug": "sir-roland-prowd",
+            "url": "encora.it/shows/huzzah/characters/sir-roland-prowd",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 15715,
+            "name": "Lance Arthur Smith",
+            "slug": "lance-arthur-smith",
+            "url": "encora.it/performers/lance-arthur-smith",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94850,
+            "name": "Johnny Mirandola",
+            "slug": "johnny-mirandola",
+            "url": "encora.it/shows/huzzah/characters/johnny-mirandola",
+            "order": 5
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 3550,
+            "name": "Kate Shindle",
+            "slug": "kate-shindle",
+            "url": "encora.it/performers/kate-shindle",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94839,
+            "name": "Anne Bonny the Pirate Queen",
+            "slug": "anne-bonny-pirate-queen",
+            "url": "encora.it/shows/huzzah/characters/anne-bonny-pirate-queen",
+            "order": 6
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 7092,
+            "name": "Matt DaSilva",
+            "slug": "matt-dasilva",
+            "url": "encora.it/performers/matt-dasilva",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94842,
+            "name": "Troubadour Tim",
+            "slug": "troubadour-tim",
+            "url": "encora.it/shows/huzzah/characters/troubadour-tim",
+            "order": 7
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2205,
+            "name": "Kevin Pariseau",
+            "slug": "kevin-pariseau",
+            "url": "encora.it/performers/kevin-pariseau",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94849,
+            "name": "Sir John Thomas Morningwood",
+            "slug": "sir-john-thomas-morningwood",
+            "url": "encora.it/shows/huzzah/characters/sir-john-thomas-morningwood",
+            "order": 8
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2028,
+            "name": "Josh Breckenridge",
+            "slug": "josh-breckenridge",
+            "url": "encora.it/performers/josh-breckenridge",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94837,
+            "name": "Inigo Johnson",
+            "slug": "inigo-johnson",
+            "url": "encora.it/shows/huzzah/characters/inigo-johnson",
+            "order": 9
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 4017,
+            "name": "Mike Millan",
+            "slug": "mike-millan",
+            "url": "encora.it/performers/mike-millan",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94848,
+            "name": "Juan Diego Santiago de Fuensalida",
+            "slug": "juan-diego-santiago-de-fuensalida",
+            "url": "encora.it/shows/huzzah/characters/juan-diego-santiago-de-fuensalida",
+            "order": 10
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 5602,
+            "name": "Peyton Crim",
+            "slug": "peyton-crim",
+            "url": "encora.it/performers/peyton-crim",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94841,
+            "name": "Wayland Smith",
+            "slug": "wayland-smith",
+            "url": "encora.it/shows/huzzah/characters/wayland-smith",
+            "order": 11
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 1711,
+            "name": "Allison Guinn",
+            "slug": "allison-guinn",
+            "url": "encora.it/performers/allison-guinn",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94845,
+            "name": "The Lady Eve",
+            "slug": "lady-eve",
+            "url": "encora.it/shows/huzzah/characters/lady-eve",
+            "order": 12
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 70045,
+            "name": "Michael Louis Cusimano",
+            "slug": "michael-louis-cusimano",
+            "url": "encora.it/performers/michael-louis-cusimano",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94843,
+            "name": "Rosencrantz",
+            "slug": "rosencrantz",
+            "url": "encora.it/shows/huzzah/characters/rosencrantz",
+            "order": 13
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 25655,
+            "name": "Aaron Michael Ray",
+            "slug": "aaron-michael-ray",
+            "url": "encora.it/performers/aaron-michael-ray",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94844,
+            "name": "Guildenstern",
+            "slug": "guildenstern",
+            "url": "encora.it/shows/huzzah/characters/guildenstern",
+            "order": 14
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 115338,
+            "name": "Sophia LaRosh",
+            "slug": "sophia-larosh",
+            "url": "encora.it/performers/sophia-larosh",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94866,
+            "name": "Lady Alisoun the Healing Nun",
+            "slug": "lady-alisoun-healing-nun",
+            "url": "encora.it/shows/huzzah/characters/lady-alisoun-healing-nun",
+            "order": 15
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 4787,
+            "name": "Tatiana Lofton",
+            "slug": "tatiana-lofton",
+            "url": "encora.it/performers/tatiana-lofton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94847,
+            "name": "Pixie",
+            "slug": "pixie",
+            "url": "encora.it/shows/huzzah/characters/pixie",
+            "order": 16
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 66114,
+            "name": "Michelle Lauto",
+            "slug": "michelle-lauto",
+            "url": "encora.it/performers/michelle-lauto",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94846,
+            "name": "Wolfwalker",
+            "slug": "wolfwalker",
+            "url": "encora.it/shows/huzzah/characters/wolfwalker",
+            "order": 17
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 70045,
+            "name": "Michael Louis Cusimano",
+            "slug": "michael-louis-cusimano",
+            "url": "encora.it/performers/michael-louis-cusimano",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94867,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/huzzah/characters/ensemble",
+            "order": 18
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 25655,
+            "name": "Aaron Michael Ray",
+            "slug": "aaron-michael-ray",
+            "url": "encora.it/performers/aaron-michael-ray",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94867,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/huzzah/characters/ensemble",
+            "order": 18
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 115338,
+            "name": "Sophia LaRosh",
+            "slug": "sophia-larosh",
+            "url": "encora.it/performers/sophia-larosh",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94867,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/huzzah/characters/ensemble",
+            "order": 18
+          },
+          "status": {
+            "label": "Swing",
+            "abbreviation": "s/w"
+          }
+        },
+        {
+          "performer": {
+            "id": 4787,
+            "name": "Tatiana Lofton",
+            "slug": "tatiana-lofton",
+            "url": "encora.it/performers/tatiana-lofton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94867,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/huzzah/characters/ensemble",
+            "order": 18
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 66114,
+            "name": "Michelle Lauto",
+            "slug": "michelle-lauto",
+            "url": "encora.it/performers/michelle-lauto",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 94867,
+            "name": "Ensemble",
+            "slug": "ensemble",
+            "url": "encora.it/shows/huzzah/characters/ensemble",
+            "order": 18
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T15:49:26.000000Z",
+      "collectedAt": "2026-11-30T15:49:14.000000Z"
     },
     {
       "id": 2022930,
@@ -614516,8 +616895,8 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 94,
-      "wanters": 48,
+      "owners": 95,
+      "wanters": 47,
       "notes": null,
       "cast": [
         {
@@ -648182,7 +650561,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 154,
-      "wanters": 57,
+      "wanters": 58,
       "notes": null,
       "cast": [
         {
@@ -653969,7 +656348,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 188,
+      "owners": 189,
       "wanters": 147,
       "notes": null,
       "cast": [
@@ -668005,7 +670384,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 156,
-      "wanters": 111,
+      "wanters": 112,
       "notes": null,
       "cast": [
         {
@@ -668419,8 +670798,8 @@
       "city": "London",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 121,
-      "wanters": 74,
+      "owners": 122,
+      "wanters": 73,
       "notes": null,
       "cast": [
         {
@@ -669497,8 +671876,8 @@
       "city": "Chicago",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 26,
-      "wanters": 14,
+      "owners": 27,
+      "wanters": 13,
       "notes": null,
       "cast": [
         {
@@ -671586,7 +673965,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 110,
+      "owners": 111,
       "wanters": 64,
       "notes": null,
       "cast": [
@@ -674898,7 +677277,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 63,
-      "wanters": 46,
+      "wanters": 47,
       "notes": null,
       "cast": [
         {
@@ -677074,7 +679453,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 55,
+      "owners": 56,
       "wanters": 90,
       "notes": null,
       "cast": [
@@ -684197,7 +686576,7 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 139,
+      "owners": 140,
       "wanters": 69,
       "notes": null,
       "cast": [
@@ -695682,7 +698061,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 77,
-      "wanters": 94,
+      "wanters": 95,
       "notes": null,
       "cast": [
         {
@@ -697143,7 +699522,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 31,
-      "wanters": 77,
+      "wanters": 78,
       "notes": null,
       "cast": [
         {
@@ -704637,8 +707016,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 53,
-      "wanters": 86,
+      "owners": 55,
+      "wanters": 85,
       "notes": null,
       "cast": [
         {
@@ -705922,7 +708301,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 43,
-      "wanters": 58,
+      "wanters": 59,
       "notes": null,
       "cast": [
         {
@@ -708296,7 +710675,7 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 60,
+      "owners": 61,
       "wanters": 65,
       "notes": null,
       "cast": [
@@ -711503,7 +713882,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 38,
-      "wanters": 50,
+      "wanters": 51,
       "notes": null,
       "cast": [
         {
@@ -712004,7 +714383,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 59,
-      "wanters": 59,
+      "wanters": 60,
       "notes": null,
       "cast": [
         {
@@ -712108,8 +714487,8 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 251,
-      "wanters": 164,
+      "owners": 254,
+      "wanters": 162,
       "notes": null,
       "cast": [
         {
@@ -717024,7 +719403,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 107,
-      "wanters": 105,
+      "wanters": 106,
       "notes": null,
       "cast": [
         {
@@ -717638,7 +720017,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 98,
+      "owners": 99,
       "wanters": 106,
       "notes": null,
       "cast": [
@@ -720946,7 +723325,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 37,
+      "owners": 38,
       "wanters": 62,
       "notes": null,
       "cast": [
@@ -727155,7 +729534,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 19,
-      "wanters": 2,
+      "wanters": 3,
       "notes": "<p>There was a slip in the program that Arnold Harper II joined the company, but there was no indication of who was not in the show anymore, so there is one ensemble member credited who wasn’t actually in this performance.</p>",
       "cast": [
         {
@@ -765109,8 +767488,8 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 20,
-      "wanters": 43,
+      "owners": 21,
+      "wanters": 42,
       "notes": null,
       "cast": [
         {
@@ -775750,7 +778129,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 184,
+      "owners": 185,
       "wanters": 33,
       "notes": "Originally circulated as an SD mkv (4.20 GB).\nAn HD mp4 (10.4 GB) version is also circulating - upscaled video with aspect ratio corrections and audio converted to stereo.\nThe English ASS subtitles assume a video resolution of 854x480, the same as the screenshots.\nDaniel Cooney is credited as Dan Cooney.",
       "cast": [
@@ -783212,7 +785591,7 @@
       "city": "New York",
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
-      "owners": 74,
+      "owners": 75,
       "wanters": 20,
       "notes": "Band: Brian Drye (Trombone), Terrence Thornhill (Cello sub), Dana Lyn (Violin), Ben Perowsky (Drums), Carmen Quill (Bass sub), Ilusha Tsinadze (Guitar), Liam Robinson (Keys)",
       "cast": [
@@ -785087,7 +787466,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 7,
-      "wanters": 14,
+      "wanters": 15,
       "notes": "The Playwright's the Thing was a star-studded one-night Playbill benefit event held on April 26, 1999, at the Broadhurst Theatre in New York City to support Broadway Cares/Equity Fights AIDS. Directed by Leonard Foglia. The celebration featured star-studded readings of skits, play excerpts, and new short works written by Christopher Durang (Betty's Summer Vacation, Laughing Wild), Terrence McNally (Master Class, Love! Valour! Compassion!, Corpus Christi), and Wendy Wasserstein (An American Daughter, The Heidi Chronicles, The Sisters Rosensweig).",
       "cast": [
         {
@@ -802993,7 +805372,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 35,
-      "wanters": 6,
+      "wanters": 7,
       "notes": "No TikTok, no Reddit, no Tumblr. Listas BoqTheMunchkin’s master.",
       "cast": [
         {
@@ -818296,7 +820675,7 @@
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
       "owners": 29,
-      "wanters": 5,
+      "wanters": 6,
       "notes": null,
       "cast": [
         {
@@ -826123,7 +828502,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 62,
-      "wanters": 19,
+      "wanters": 20,
       "notes": null,
       "cast": [
         {
@@ -832024,7 +834403,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 167,
+      "owners": 168,
       "wanters": 53,
       "notes": "The original Broadway cast of Rent along with multiple Rent Alumni (from the 1997 US Tour, 2010 Hollywood Bowl, 2011 Off-Broadway Revival, and 2019 Rent Live! productions, as well as Broadway replacements and those from the final Broadway cast) perform in the musical and concert hybrid performance that was also simultaneously livestreamed to raise money for BCEFA. Multiple versions circulating, most commonly a full direct rip of the livestream which includes interviews and behind the scene footage.",
       "cast": [
@@ -835818,8 +838197,8 @@
       "city": "London",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 34,
-      "wanters": 41,
+      "owners": 35,
+      "wanters": 40,
       "notes": null,
       "cast": [
         {
@@ -838896,7 +841275,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 11,
+      "owners": 12,
       "wanters": 3,
       "notes": null,
       "cast": [
@@ -839020,7 +841399,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 16,
+      "owners": 17,
       "wanters": 12,
       "notes": null,
       "cast": [
@@ -842617,7 +844996,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 16,
+      "owners": 18,
       "wanters": 13,
       "notes": null,
       "cast": [
@@ -844192,7 +846571,7 @@
       "city": "New York",
       "giftingStatus": "Gift at your Discretion",
       "limitedStatus": "Unrestricted",
-      "owners": 22,
+      "owners": 24,
       "wanters": 14,
       "notes": null,
       "cast": [
@@ -845454,7 +847833,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 27,
-      "wanters": 2,
+      "wanters": 3,
       "notes": null,
       "cast": [
         {
@@ -845920,7 +848299,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 23,
-      "wanters": 6,
+      "wanters": 7,
       "notes": null,
       "cast": [
         {
@@ -846671,7 +849050,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 18,
-      "wanters": 1,
+      "wanters": 2,
       "notes": null,
       "cast": [
         {
@@ -846852,7 +849231,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 45,
-      "wanters": 10,
+      "wanters": 11,
       "notes": null,
       "cast": [
         {
@@ -851081,7 +853460,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 26,
-      "wanters": 4,
+      "wanters": 5,
       "notes": null,
       "cast": [
         {
@@ -854203,7 +856582,7 @@
       "giftingStatus": "Never Gift",
       "limitedStatus": "Unrestricted",
       "owners": 20,
-      "wanters": 4,
+      "wanters": 5,
       "notes": null,
       "cast": [
         {
@@ -854611,6 +856990,853 @@
       ],
       "updatedAt": "2026-11-24T12:24:08.000000Z",
       "collectedAt": "2026-11-24T12:23:58.000000Z"
+    },
+    {
+      "id": 2043086,
+      "show": "Oh, Mary!",
+      "tour": "West End",
+      "date": {
+        "full_date": "2026-06-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": null,
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "AndrewLloydWebbersiPad",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "MP4 - 3.12 GB",
+      "venue": "Trafalgar Theatre",
+      "city": "London",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 11,
+      "wanters": 14,
+      "notes": null,
+      "cast": [
+        {
+          "performer": {
+            "id": 124085,
+            "name": "Georgie Lagden",
+            "slug": "georgie-lagden",
+            "url": "encora.it/performers/georgie-lagden",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 72709,
+            "name": "Mary Todd Lincoln",
+            "slug": "mary-todd-lincoln",
+            "url": "encora.it/shows/oh-mary/characters/mary-todd-lincoln",
+            "order": 1
+          },
+          "status": {
+            "label": "Standby",
+            "abbreviation": "s/b"
+          }
+        },
+        {
+          "performer": {
+            "id": 20485,
+            "name": "Scott Karim",
+            "slug": "scott-karim",
+            "url": "encora.it/performers/scott-karim",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 72710,
+            "name": "Mary's Husband",
+            "slug": "marys-husband",
+            "url": "encora.it/shows/oh-mary/characters/marys-husband",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 58829,
+            "name": "Dino Fetscher",
+            "slug": "dino-fetscher",
+            "url": "encora.it/performers/dino-fetscher",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 72711,
+            "name": "Mary's Teacher",
+            "slug": "marys-teacher",
+            "url": "encora.it/shows/oh-mary/characters/marys-teacher",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 84411,
+            "name": "Geri Allen",
+            "slug": "geri-allen",
+            "url": "encora.it/performers/geri-allen",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 72712,
+            "name": "Mary's Chaperone",
+            "slug": "marys-chaperone",
+            "url": "encora.it/shows/oh-mary/characters/marys-chaperone",
+            "order": 4
+          },
+          "status": {
+            "label": "Standby",
+            "abbreviation": "s/b"
+          }
+        },
+        {
+          "performer": {
+            "id": 84876,
+            "name": "Oliver Stockley",
+            "slug": "oliver-stockley",
+            "url": "encora.it/performers/oliver-stockley",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 72713,
+            "name": "Mary's Husband's Assistant",
+            "slug": "marys-husbands-assistant",
+            "url": "encora.it/shows/oh-mary/characters/marys-husbands-assistant",
+            "order": 5
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T05:27:11.000000Z",
+      "collectedAt": "2026-11-30T05:27:05.000000Z"
+    },
+    {
+      "id": 2043087,
+      "show": "Romeo and Juliet (Shakespeare)",
+      "tour": "West End Revival (2026 Robert Icke)",
+      "date": {
+        "full_date": "2026-05-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": null,
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "AndrewLloydWebbersiPad",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "MP4 - 7.17 GB",
+      "venue": null,
+      "city": null,
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 11,
+      "wanters": 10,
+      "notes": null,
+      "cast": [
+        {
+          "performer": {
+            "id": 127824,
+            "name": "Noah Jupe",
+            "slug": "noah-jupe",
+            "url": "encora.it/performers/noah-jupe",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6500,
+            "name": "Romeo",
+            "slug": "romeo",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/romeo",
+            "order": 1
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 18365,
+            "name": "Sadie Sink",
+            "slug": "sadie-sink",
+            "url": "encora.it/performers/sadie-sink",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6499,
+            "name": "Juliet",
+            "slug": "juliet",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/juliet",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 95250,
+            "name": "Dylan Corbett-Bader",
+            "slug": "dylan-corbett-bader",
+            "url": "encora.it/performers/dylan-corbett-bader",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6503,
+            "name": "Benvolio",
+            "slug": "benvolio",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/benvolio",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 94829,
+            "name": "Kasper Hilton-Hille",
+            "slug": "kasper-hilton-hille",
+            "url": "encora.it/performers/kasper-hilton-hille",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6502,
+            "name": "Mercutio",
+            "slug": "mercutio",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/mercutio",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 89486,
+            "name": "David Shelley",
+            "slug": "david-shelley",
+            "url": "encora.it/performers/david-shelley",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 42772,
+            "name": "Montague",
+            "slug": "montague",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/montague",
+            "order": 7
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 112650,
+            "name": "Clark Gregg",
+            "slug": "clark-gregg",
+            "url": "encora.it/performers/clark-gregg",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6507,
+            "name": "Lord Capulet",
+            "slug": "lord-capulet",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/lord-capulet",
+            "order": 8
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 29007,
+            "name": "Eden Epstein",
+            "slug": "eden-epstein",
+            "url": "encora.it/performers/eden-epstein",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 18801,
+            "name": "Lady Capulet",
+            "slug": "lady-capulet",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/lady-capulet",
+            "order": 9
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 67681,
+            "name": "Aruna Jalloh",
+            "slug": "aruna-jalloh",
+            "url": "encora.it/performers/aruna-jalloh",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 76987,
+            "name": "Tybalt",
+            "slug": "tybalt",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/tybalt",
+            "order": 10
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 26760,
+            "name": "Clare Perkins",
+            "slug": "clare-perkins",
+            "url": "encora.it/performers/clare-perkins",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6504,
+            "name": "The Nurse",
+            "slug": "nurse",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/nurse",
+            "order": 11
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 92115,
+            "name": "Lewis Shepherd",
+            "slug": "lewis-shepherd",
+            "url": "encora.it/performers/lewis-shepherd",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6505,
+            "name": "Paris",
+            "slug": "paris",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/paris",
+            "order": 13
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 5711,
+            "name": "John Marquez",
+            "slug": "john-marquez",
+            "url": "encora.it/performers/john-marquez",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 6506,
+            "name": "Friar Laurence",
+            "slug": "friar-laurence",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/friar-laurence",
+            "order": 15
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 94829,
+            "name": "Kasper Hilton-Hille",
+            "slug": "kasper-hilton-hille",
+            "url": "encora.it/performers/kasper-hilton-hille",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 18806,
+            "name": "Friar John",
+            "slug": "friar-john",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/friar-john",
+            "order": 16
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 89486,
+            "name": "David Shelley",
+            "slug": "david-shelley",
+            "url": "encora.it/performers/david-shelley",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 18805,
+            "name": "Apothecary",
+            "slug": "apothecary",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/apothecary",
+            "order": 18
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 88602,
+            "name": "Alexander Uzoka",
+            "slug": "alexander-uzoka",
+            "url": "encora.it/performers/alexander-uzoka",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 18809,
+            "name": "Gregory",
+            "slug": "gregory",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/gregory",
+            "order": 19
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 123525,
+            "name": "Jamie Ankrah",
+            "slug": "jamie-ankrah",
+            "url": "encora.it/performers/jamie-ankrah",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 18804,
+            "name": "Peter",
+            "slug": "peter",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/peter",
+            "order": 21
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 103675,
+            "name": "Alex Felton",
+            "slug": "alex-felton",
+            "url": "encora.it/performers/alex-felton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 18810,
+            "name": "Abraham",
+            "slug": "abraham",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/abraham",
+            "order": 22
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 127825,
+            "name": "Ada Grey",
+            "slug": "ada-grey",
+            "url": "encora.it/performers/ada-grey",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 63477,
+            "name": "Servant",
+            "slug": "servant",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/servant",
+            "order": 26
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 93579,
+            "name": "Caroline Moroney",
+            "slug": "caroline-moroney",
+            "url": "encora.it/performers/caroline-moroney",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 63477,
+            "name": "Servant",
+            "slug": "servant",
+            "url": "encora.it/shows/romeo-and-juliet-shakespeare/characters/servant",
+            "order": 26
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T05:27:28.000000Z",
+      "collectedAt": "2026-11-30T05:27:19.000000Z"
+    },
+    {
+      "id": 2043088,
+      "show": "Operation Mincemeat",
+      "tour": "First UK Tour",
+      "date": {
+        "full_date": "2026-05-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": "5",
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "AndrewLloydWebbersiPad",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "MP4 - 5.92 GB",
+      "venue": null,
+      "city": "Brighton",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 21,
+      "wanters": 31,
+      "notes": null,
+      "cast": [
+        {
+          "performer": {
+            "id": 26585,
+            "name": "Holly Sumpton",
+            "slug": "holly-sumpton",
+            "url": "encora.it/performers/holly-sumpton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 34332,
+            "name": "Ewen Montagu & Others",
+            "slug": "ewen-montagu",
+            "url": "encora.it/shows/operation-mincemeat/characters/ewen-montagu",
+            "order": 1
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 23206,
+            "name": "Seán Carey",
+            "slug": "sean-carey",
+            "url": "encora.it/performers/sean-carey",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 34328,
+            "name": "Charles Cholmondeley & Others",
+            "slug": "charles-cholmondeley",
+            "url": "encora.it/shows/operation-mincemeat/characters/charles-cholmondeley",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 39821,
+            "name": "Jamie-Rose Monk",
+            "slug": "jamie-rose-monk",
+            "url": "encora.it/performers/jamie-rose-monk",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 36971,
+            "name": "Johnny Bevan & Others",
+            "slug": "johnny-bevan",
+            "url": "encora.it/shows/operation-mincemeat/characters/johnny-bevan",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 90429,
+            "name": "Christian Andrews",
+            "slug": "christian-andrews",
+            "url": "encora.it/performers/christian-andrews",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 69095,
+            "name": "Hester Leggatt & Others",
+            "slug": "hester-leggatt",
+            "url": "encora.it/shows/operation-mincemeat/characters/hester-leggatt",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 91206,
+            "name": "Katy Ellis",
+            "slug": "katy-ellis",
+            "url": "encora.it/performers/katy-ellis",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 34330,
+            "name": "Jean Leslie & Others",
+            "slug": "jean-leslie",
+            "url": "encora.it/shows/operation-mincemeat/characters/jean-leslie",
+            "order": 5
+          },
+          "status": {
+            "label": "Standby",
+            "abbreviation": "s/b"
+          }
+        }
+      ],
+      "updatedAt": "2026-11-30T05:27:44.000000Z",
+      "collectedAt": "2026-11-30T05:27:35.000000Z"
+    },
+    {
+      "id": 2043089,
+      "show": "Jesus Christ Superstar",
+      "tour": "Second West End Revival",
+      "date": {
+        "full_date": "2026-11-01",
+        "month_known": true,
+        "day_known": false,
+        "date_variant": "2",
+        "time": "unknown"
+      },
+      "time": "unknown",
+      "master": "AndrewLloydWebbersiPad",
+      "mediaType": "video",
+      "recordingType": "bootleg",
+      "amountRecorded": "complete",
+      "format": "MP4 - 4.45 GB",
+      "venue": "London Palladium",
+      "city": "London",
+      "giftingStatus": "Gift at your Discretion",
+      "limitedStatus": "Unrestricted",
+      "owners": 14,
+      "wanters": 23,
+      "notes": null,
+      "cast": [
+        {
+          "performer": {
+            "id": 109945,
+            "name": "Sam Ryder",
+            "slug": "sam-ryder",
+            "url": "encora.it/performers/sam-ryder",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2322,
+            "name": "Jesus Christ",
+            "slug": "jesus-christ",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/jesus-christ",
+            "order": 1
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 6572,
+            "name": "Tyrone Huntley",
+            "slug": "tyrone-huntley",
+            "url": "encora.it/performers/tyrone-huntley",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2324,
+            "name": "Judas Iscariot",
+            "slug": "judas-iscariot",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/judas-iscariot",
+            "order": 2
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 68250,
+            "name": "Desmonda Cathabel",
+            "slug": "desmonda-cathabel",
+            "url": "encora.it/performers/desmonda-cathabel",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2325,
+            "name": "Mary Magdalene",
+            "slug": "mary-magdalene",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/mary-magdalene",
+            "order": 3
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 2752,
+            "name": "David Thaxton",
+            "slug": "david-thaxton",
+            "url": "encora.it/performers/david-thaxton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2326,
+            "name": "Pontius Pilate",
+            "slug": "pontius-pilate",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/pontius-pilate",
+            "order": 4
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 17075,
+            "name": "Bob Harms",
+            "slug": "bob-harms",
+            "url": "encora.it/performers/bob-harms",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2327,
+            "name": "Caiaphas",
+            "slug": "caiaphas",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/caiaphas",
+            "order": 5
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 124310,
+            "name": "Matty Juniosa",
+            "slug": "matty-juniosa",
+            "url": "encora.it/performers/matty-juniosa",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2328,
+            "name": "Annas",
+            "slug": "annas",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/annas",
+            "order": 6
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 15963,
+            "name": "Phil King",
+            "slug": "phil-king",
+            "url": "encora.it/performers/phil-king",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2331,
+            "name": "Peter",
+            "slug": "peter",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/peter",
+            "order": 7
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 92816,
+            "name": "Eric Lewis",
+            "slug": "eric-lewis",
+            "url": "encora.it/performers/eric-lewis",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2330,
+            "name": "Simon Zealotes",
+            "slug": "simon-zealotes",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/simon-zealotes",
+            "order": 8
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 16923,
+            "name": "Reece Shearsmith",
+            "slug": "reece-shearsmith",
+            "url": "encora.it/performers/reece-shearsmith",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 2329,
+            "name": "King Herod",
+            "slug": "king-herod",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/king-herod",
+            "order": 9
+          },
+          "status": null
+        },
+        {
+          "performer": {
+            "id": 73360,
+            "name": "Charley Warburton",
+            "slug": "charley-warburton",
+            "url": "encora.it/performers/charley-warburton",
+            "is_theatre": true,
+            "is_ballet": false,
+            "is_opera": false
+          },
+          "character": {
+            "id": 42060,
+            "name": "Mob Leader",
+            "slug": "mob-leader",
+            "url": "encora.it/shows/jesus-christ-superstar/characters/mob-leader",
+            "order": 20
+          },
+          "status": null
+        }
+      ],
+      "updatedAt": "2026-11-30T05:28:05.000000Z",
+      "collectedAt": "2026-11-30T05:27:57.000000Z"
     },
     {
       "id": 2043104,
